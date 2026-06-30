@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5b0298/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0298/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 歷代崇道記
+  date: '2015-08-29 00:15:57.569067'
+  source:
+    repository: kanripo
+    path: KR5b0298
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0298_000-ZTDZ.yaml, hash: 'sha256:e1bbbe4d427001a9066871480272226e93aee1491c9f97baa641431a180de6dc'}
+  - {seq: 1, filename: KR5b0298_001-ZTDZ.yaml, hash: 'sha256:86ad7aedec286991db92267fcd9ec3f2ff3f10ed4df8a8c58f629bbbb8d78cd3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0298_000-ZTDZ.markers.yaml, hash: 'sha256:d92df613cad6bfec6830c3e88caccb899d9f04fbee048d1cab7cebef6ea65f54'}
+  - {seq: 1, role: markers, filename: assets/KR5b0298_001-ZTDZ.markers.yaml, hash: 'sha256:251ffebac668bfa5cf48cd5dd27b1b679aca681b1ffbe7050df93668f27650b3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0298_SJB_000-110001a
+    span:
+    - body
+    - 0
+    - 330
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5b0298_SJB_001-110001b
+    span:
+    - body
+    - 0
+    - 6328
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:6bfc02579a4aab2dea3f5177b99f16c1ceeb3a9dd6e12c06279cfcf164defc21

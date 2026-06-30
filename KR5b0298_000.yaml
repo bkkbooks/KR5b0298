@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5b0298/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 歷代崇道記惟一穆王朴崑崙山王屋山嵩山華山泰山衡山恆山終南山會稽山青城山天台山羅浮山崆峒山致王母觀前後度道士五千餘人泰始皇帝併吞六國招方士好長生之術遣使往蓬萊採不死藥造宫觀一百餘所度道士一千七百餘人漢文帝竇太后並好黃老之術造宫觀七十二所勑天下如不通黃老經者不得注官又親訪河上公問道德之要天下大治計度道士一千餘人孝武帝奉道彌篤感王母降於宫中遺帝白銀像五軀曰是太上老君之真形也帝别營三殿而供養之後移像於柏梁臺上後又移於甘泉宫內以一殿而並列之南向設座自兹始也又度公主數人及度道士約五千餘人并造觀三百餘所其嵩嶽萬歲觀泰山登封觀華山集仙觀終南望靈觀王屋通天觀並不得令庶姓居之以為恆式其萬歲觀因帝巡幸而聞山呼遂捨行宫而為觀焉至孝宣帝時有上黨郡功曹李惲因入抱犢山採藥於石室內獲
+  hash: sha256:e36450a9b2c62ba332a2ba8309345e9c3cac147891565458811587aac1dffcd5
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5b0298_HFL_000-001a, image: hfl/0329/0329-004.png}
+metadata:
+  title: 歷代崇道記
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-29 00:15:57.569067'
+  source:
+    repository: kanripo
+    path: KR5b0298/KR5b0298_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:ed182d73d253f8fa91f8bfb0e89c0dd3bf4a767f11a744488fa80879e0567fec

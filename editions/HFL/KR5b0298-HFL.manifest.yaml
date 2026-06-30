@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5b0298/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5b0298/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 歷代崇道記
+  date: '2015-08-29 00:15:57.569067'
+  source:
+    repository: kanripo
+    path: KR5b0298
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0298_000-HFL.yaml, hash: 'sha256:4a5fd95f4ff4cfb19eb734af95c027b853c3e4a17c2d4684de0a95d009a9e9ee'}
+  - {seq: 1, filename: KR5b0298_001-HFL.yaml, hash: 'sha256:35988fb7c3553864e7b22eb936949325f15a364148e65ed4a66acf136d7c9d20'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0298_000-HFL.markers.yaml, hash: 'sha256:a60a546e7730653e5f3b1644835bec4cad963874638bc7d4cfcca0edbd0eb541'}
+  - {seq: 1, role: markers, filename: assets/KR5b0298_001-HFL.markers.yaml, hash: 'sha256:843379cb75f228fbe40ad26fb225d5231848f5a5708616b3f0af254d6cd878d3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0298_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 330
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5b0298_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 6328
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:1c86cc2e72faf9ce51c950a978cb57df716dfdd140b0ffff1b135e701377664b
